@@ -27,7 +27,7 @@ START -> retrieve_memories -> call_model -> save_memory -> END
 ## 使用方法
 
 ```bash
-cd /Users/bytedance/mem0
+cd mem0
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
